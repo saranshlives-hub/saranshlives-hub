@@ -55,6 +55,21 @@ A machine learning application designed to predict customer churn.
 
 [View Project](https://github.com/saranshlives-hub/customer-churn-prediction)
 
+
+### 3. Student Management System – Python & MySQL
+
+A console-based application for managing student records with secure admin authentication.
+
+- Complete CRUD operations (Create, Read, Update, Delete).
+- Student search and department summaries.
+- Secure password hashing and SQL injection protection.
+- Input validation and automated unit tests.
+
+**Tech:** Python, MySQL, mysql-connector-python
+
+[View Project](https://github.com/saranshlives-hub/student-management-system)
+
+
 ---
 
 ## 🌱 Currently Learning
